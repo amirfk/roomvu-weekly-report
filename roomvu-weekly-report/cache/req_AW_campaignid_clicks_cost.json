@@ -447,5 +447,33 @@
 "Cost": 16.9758
 }
 ]
+},
+"e7c82548c74a9f60": {
+"fetched_at": "2026-12-30T23:43Z",
+"date_range_type": "last_year_inc",
+"start": "2026-12-23",
+"end": "2026-12-29",
+"rows": [
+{
+"Campaignid": "11179321084",
+"Clicks": 492,
+"Cost": 396.28
+},
+{
+"Campaignid": "20853114375",
+"Clicks": 161,
+"Cost": 135.4469
+},
+{
+"Campaignid": "17809534029",
+"Clicks": 89,
+"Cost": 212.7435
+},
+{
+"Campaignid": "17948075953",
+"Clicks": 5,
+"Cost": 17.89
+}
+]
 }
 }
